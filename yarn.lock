@@ -191,7 +191,7 @@ __metadata:
     elm: "npm:^0.19.2-0"
     elm-hot: "npm:^1.1.6"
     vite: "npm:^8.4.0"
-    vite-plugin-elm: "npm:^4.0.0"
+    vite-plugin-elm: "npm:^4.1.1"
   languageName: unknown
   linkType: soft
 
@@ -630,14 +630,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-elm@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "vite-plugin-elm@npm:4.0.0"
+"vite-plugin-elm@npm:^4.1.1":
+  version: 4.1.1
+  resolution: "vite-plugin-elm@npm:4.1.1"
   dependencies:
     tinyexec: "npm:^1.3.1"
   peerDependencies:
     vite: ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/c8afd496611bcf3d1568f4b92abe9c5f4d91233f05eacde0c7738975873803c44c3722374bc2820801ba4f938c2a7e4c9e2dddf48154ef2cfc8e3bde813b0cd3
+  checksum: 10c0/1261ca15af64b4b7228fdfe4001b0bec9e12315071e42dfe1216ea453cee9c167876a893e3899cf788bf5be805531186680ff297397e18e1ee5df6604d08b1e7
   languageName: node
   linkType: hard
 
